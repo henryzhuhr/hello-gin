@@ -1,0 +1,12 @@
+{
+  "gopls": {
+    "formatting.local": "hello-gin", // ← 替换为你的 module 名（go.mod 中的 module 路径）
+  },
+  "python.testing.pytestArgs": [
+    ".",
+    "-s",
+    "-v",
+  ],
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestEnabled": true,
+}
