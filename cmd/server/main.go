@@ -4,16 +4,13 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/gin-gonic/gin"
+	"hello-gin/internal/routes"
 )
 
 func main() {
-	router := gin.Default()
-	router.GET("/ping", func(c *gin.Context) {
-		c.JSON(http.StatusOK, gin.H{
-			"message": "pong",
-		})
-	})
+	// 使用统一的路由初始化
+	router := routes.InitHTTPServer()
+
 	s := &http.Server{
 		Addr:           ":8080",
 		Handler:        router,
